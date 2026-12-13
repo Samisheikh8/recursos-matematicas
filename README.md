@@ -16,3 +16,8 @@ Sin registro, siempre gratis. Pensada para estudiantes, docentes y familias.
 
 - [Cómo enseñar los porcentajes paso a paso](guias/como-ensenar-porcentajes.md): guía con la fórmula, los descuentos y el IVA. También publicada en el [blog](https://cadojp-matematicas.blogspot.com/2026/11/porcentajes-paso-paso-como-ensenarlos.html).
 - [Cómo enseñar las fracciones](guias/como-ensenar-fracciones.md): guía con ejemplos reales y el método para comparar fracciones.
+
+
+## Novedades de diciembre
+
+Este mes estoy añadiendo guías nuevas para Primaria con el mismo enfoque de siempre: primero el significado, después el algoritmo. La división larga, por ejemplo, se entiende mejor como un reparto que se repite: repartir, multiplicar, restar y bajar. Si queréis verlo con un ejemplo completo, podéis [seguir una división larga paso a paso](https://aliciacalculadoraonline.com/calculadora-de-division/) y compararla con el trabajo del cuaderno.
